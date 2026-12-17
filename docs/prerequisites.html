@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Installation prerequisites | Python refresh</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <a class="skip" href="#setup">Skip to setup</a>
+        <header class="hero"><div class="hero-inner">
+            <div class="brand"><span class="brand-mark" aria-hidden="true">Py</span><span>PRODUCTION AI BOOTCAMP</span></div>
+            <div class="hero-grid"><div><p class="eyebrow">BEFORE YOU BEGIN</p><h1>Installation<br><span>prerequisites</span></h1><p class="lead">Get your computer ready for the Python refresh and, later, the bootcamp starter.</p><div class="actions"><a class="button" href="index.html">Back to the course</a></div></div><div class="hero-card"><span class="card-kicker">YOUR SETUP</span><strong>Start with Python</strong><p>The tutorial examples need Python and a text editor. The starter's extra packages come later.</p></div></div>
+            </div></header>
+            <div class="layout">
+            <aside class="sidebar"><p class="side-label">SETUP GUIDE</p><nav aria-label="Prerequisites"><a href="index.html"><span>←</span> Course</a><a href="#python"><span>01</span> Python &amp; editor</a><a href="#starter"><span>02</span> Starter dependencies</a><a href="#help"><span>03</span> Troubleshooting</a></nav><p class="side-note">Follow your organization's software policy on a work or school computer.</p></aside>
+            <main id="setup" class="main"><article class="lesson">
+            <h2 id="python">1. Python and a place to write</h2>
+            <p>The tutorial uses Python 3.11, a plain-text editor and a terminal. An IDE is not required; VS Code is optional. You do not need the starter's extra packages, an API key or a model account for the Python refresh examples.</p>
+            <p><strong>Open a terminal.</strong> On Windows, open PowerShell from Start. On a Mac, open Terminal from Spotlight. On Linux, open your Terminal app. Type each command in that window, press Enter and wait for the prompt to return. Do not type commands into a browser or a Python prompt marked <code>&gt;&gt;&gt;</code>.</p>
+<p><strong>Windows:</strong> In PowerShell, check <code>py -3.11 --version</code>. If it reports Python 3.11, you are ready. Otherwise visit <a href="https://www.python.org/downloads/windows/">Python's Windows downloads</a>, download and open the Python Install Manager, and follow its prompts (or use your organization's approved installer). Close and reopen PowerShell, run <code>py install 3.11</code>, wait for it to finish, and check <code>py -3.11 --version</code> again. The <a href="https://docs.python.org/3/using/windows.html">Windows guide</a> can help if <code>py</code> is not found.</p>
+            <p><strong>Mac:</strong> In Terminal, check <code>python3.11 --version</code>. If it reports Python 3.11, you are ready. Otherwise use an approved Python 3.11 installer from <a href="https://www.python.org/downloads/macos/">python.org</a>; if Homebrew is already approved and installed, <code>brew install python@3.11</code> is another option. Reopen Terminal and check again.</p>
+            <p><strong>Linux:</strong> Use your distribution's supported Python 3.11 and virtual-environment package. On Debian 12, for example, run <code>sudo apt update</code> and then <code>sudo apt install python3.11 python3.11-venv</code>. Check with <code>python3.11 --version</code>. Ask IT if you cannot install software.</p>
+            <p><strong>Chromebook:</strong> If supported, enable the Linux development environment in Settings and open its Terminal. Follow the Linux steps for that environment or ask your instructor for an approved alternative.</p>
+            <p><strong>Editor:</strong> Use Notepad on Windows, TextEdit in plain-text mode on Mac, or another plain-text editor. Save files with a <code>.py</code> ending. The first lesson walks you through making and running a file.</p>
+            <h2 id="starter">2. Install the bootcamp starter dependencies</h2>
+            <p>Do this after the refresh, when you are ready for the starter. You need internet access, Git and permission to access the private bootcamp repository. The course's final section explains how to clone it. If access is denied, ask the instructor; do not share passwords or tokens.</p>
+            <p>In the terminal, move into your cloned <code>production-ai-bootcamp-course</code> folder. A virtual environment is a separate folder for this project's packages. Create it, then install using the matching commands below. Run one line at a time and wait for each to finish.</p>
+<p><strong>Mac / Linux:</strong></p><pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>python3.11 -m venv .venv&#10;.venv/bin/python -m pip install -r requirements.txt</code></pre>
+<p><strong>Windows PowerShell:</strong></p><pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>py -3.11 -m venv .venv&#10;.\.venv\Scripts\python.exe -m pip install -r requirements.txt</code></pre>
+                    <p><code>requirements.txt</code> lists the starter's direct dependencies. For the versions tested for this starter, use <code>requirements-lock.txt</code> instead of <code>requirements.txt</code> in the install command (not both). The lock was resolved on macOS with Python 3.11; if it fails on your machine, keep the error and ask the instructor before changing versions at random.</p>
+                    <p>The commands use the environment's Python directly, so activating it is not necessary. When installation finishes without an error, return to the <a href="index.html#user-content-7-readiness-check-15-minutes">course's final steps</a> for the checks and local demo. See <a href="https://github.com/honestsoul/production-ai-bootcamp-course/blob/main/STARTER.md">STARTER.md</a> for the full starter instructions; repository access is required.</p>
+                    <h2 id="help">3. If something goes wrong</h2>
+                    <ul><li><strong>Command not found:</strong> Check spelling, reopen the terminal and repeat the Python version check. Ask IT about approved installation.</li><li><strong>File not found:</strong> Check that the terminal is in the cloned project folder and that the requirements file is there.</li><li><strong>Install fails:</strong> Check your connection and Python version. Copy the error, remove private information and ask the instructor for help.</li></ul>
+                    <p><a href="index.html">← Return to the Python refresh</a></p>
+                </article></main></div>
+                <footer><p>Python refresh · Production AI Bootcamp</p></footer>
+            </body>
+            </html>
