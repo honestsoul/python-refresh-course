@@ -59,3 +59,36 @@ footer strong, footer span { display: block; } footer strong { color: var(--blue
 @media (max-width: 820px) { .hero-inner { padding: 24px 22px 48px; } .hero-grid { grid-template-columns: 1fr; padding-top: 42px; gap: 28px; } .hero-card { max-width: 480px; } .layout { display: block; margin: 0 auto 48px; padding: 22px; } .sidebar { position: static; max-height: none; margin-bottom: 18px; } .sidebar nav { grid-template-columns: repeat(2, minmax(0, 1fr)); } footer { margin: 0 22px; } }
 @media (max-width: 520px) { .sidebar nav { grid-template-columns: 1fr; } .hero h1 { font-size: 2.45rem; } .lesson { padding: 24px 19px; } footer { display: block; } footer a { display: inline-block; margin-top: 15px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* Warm paper and plum palette */
+:root { --blue: #824154; --blue-dark: #4b2c37; --yellow: #ead5ca; --ink: #30272b; --muted: #6c5d60; --line: #e3d8cf; --paper: #f6f1e9; }
+a { color: #843a52; }
+a:focus-visible { outline-color: #a54f62; }
+.hero { color: #30272b; background: radial-gradient(circle at 88% 15%, #e9d6cb 0, transparent 36%), linear-gradient(135deg, #faf6ef, #efe3da); border-bottom: 1px solid #e4d6cc; }
+.brand-mark { background: #4b2c37; color: #fff9f2; }
+.eyebrow, .hero h1 span { color: #893e54; }
+.lead { color: #594b50; }
+.button { background: #743548; color: #fffaf4; }
+.button:hover { background: #572739; }
+.button.secondary { background: transparent; border-color: #9d7982; color: #4b2c37; }
+.button.secondary:hover { background: #eadbd3; }
+.hero-card { color: #fff9f2; background: #4b2c37; border-color: #4b2c37; box-shadow: 0 18px 40px #4b2c3733; }
+.card-kicker { color: #f2c8b7; }
+.hero-card p { color: #eadce0; }
+.sidebar, .lesson { background: #fffdf9; box-shadow: 0 16px 45px #4b2c370d; }
+.sidebar nav a { color: #4c3c41; }
+.sidebar nav a:hover, .sidebar nav a:focus-visible { background: #f4e8e3; color: #743548; }
+.sidebar nav span, .sidebar nav small { color: #79686a; }
+.intro { background: #f8eee7; border-color: #ead5ca; color: #513c40; }
+.intro-icon { background: #ead5ca; color: #4b2c37; }
+.lesson > p:first-of-type { color: #605054; }
+.lesson h2 { color: #4b2c37; }
+.lesson code { color: #743548; background: #f5eae5; }
+.highlight { background: #292327; box-shadow: 0 10px 25px #4b2c3718; }
+.highlight::before { color: #d0bfc2; }
+.highlight pre { color: #f5ebe4; }
+.pl-k, .pl-kos { color: #e9aeb1; }
+.pl-s, .pl-s1 { color: #cbd8b8; }
+.pl-c1, .pl-en { color: #f1c5a8; }
+.pl-c { color: #b8c1b0; }
+footer { border-color: #ded1c8; }
+.highlight code { color: inherit; background: none; }
