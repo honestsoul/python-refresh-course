@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Python refresh | Production AI Bootcamp</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <a class="skip" href="#course">Skip to course</a>
+        <header class="hero" id="top">
+            <div class="hero-inner">
+                <div class="brand"><span class="brand-mark" aria-hidden="true">Py</span><span>PRODUCTION AI BOOTCAMP</span></div>
+                <div class="hero-grid">
+                    <div>
+                        <p class="eyebrow">PYTHON PREP · 2–3 HOURS</p>
+                        <h1>Python refresh:<br><span>ready for the Production AI Bootcamp</span></h1>
+                        <p class="lead">A short, hands-on refresher for people who have programmed before and want to get comfortable with the Python used in the bootcamp.</p>
+                        <div class="actions"><a class="button" href="#user-content-1-run-a-file-15-minutes">Start learning <span aria-hidden="true">→</span></a><a class="button secondary" href="#user-content-7-readiness-check-15-minutes">Readiness check</a></div>
+                        </div>
+                        <div class="hero-card"><span class="card-kicker">YOUR LEARNING PATH</span><strong>Work in order</strong><p>Type and run the examples, then try each check before opening the answers.</p><div class="card-bottom"><span>7 steps</span><span>No API key needed</span></div></div>
+                        </div>
+                    </div>
+                </header>
+                <div class="layout">
+                    <aside class="sidebar">
+                        <p class="side-label">YOUR COURSE</p>
+                        <nav aria-label="Course sections">
+                            <a href="#user-content-1-run-a-file-15-minutes"><span>01</span> Run a file <small>15 min</small></a>
+                            <a href="#user-content-2-values-and-decisions-20-minutes"><span>02</span> Values &amp; decisions <small>20 min</small></a>
+                            <a href="#user-content-3-functions-20-minutes"><span>03</span> Functions <small>20 min</small></a>
+                            <a href="#user-content-4-lists-loops-and-dictionaries-25-minutes"><span>04</span> Lists &amp; dictionaries <small>25 min</small></a>
+                            <a href="#user-content-5-json-15-minutes"><span>05</span> JSON <small>15 min</small></a>
+                            <a href="#user-content-6-put-it-together-30-minutes"><span>06</span> Put it together <small>30 min</small></a>
+                            <a href="#user-content-7-readiness-check-15-minutes"><span>07</span> Readiness check <small>15 min</small></a>
+                            <a href="#user-content-answers"><span>✓</span> Answers</a>
+                        </nav>
+                        <p class="side-note">Take it at your own pace.<br>Use fictional data for practice.</p>
+                    </aside>
+                    <main id="course" class="main">
+                        <div class="intro"><span class="intro-icon" aria-hidden="true">✦</span><p><strong>Before you begin</strong><br>Work in order, run the examples, and try the checks before looking at the answers.</p></div>
+                        <article class="lesson"><div class="markdown-heading"><h1 class="heading-element">Python refresh: ready for the Production AI Bootcamp</h1><a id="user-content-python-refresh-ready-for-the-production-ai-bootcamp" class="anchor" aria-label="Permalink: Python refresh: ready for the Production AI Bootcamp" href="#user-content-python-refresh-ready-for-the-production-ai-bootcamp"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>A short, hands-on refresher for people who have programmed before but want to get comfortable with the Python used in the bootcamp. Work in order; type and run the examples, then try each check before opening the answers. Allow about 2–3 hours, at your own pace.</p>
+<p>By the end you should be able to run a Python file, read variables and conditions, write a small function, work with lists and dictionaries, read JSON, and run a test. This is not a complete Python course. No model account or API key is needed.</p>
+<div class="markdown-heading"><h2 class="heading-element">1. Run a file (15 minutes)</h2><a id="user-content-1-run-a-file-15-minutes" class="anchor" aria-label="Permalink: 1. Run a file (15 minutes)" href="#user-content-1-run-a-file-15-minutes"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>A terminal is a place to run commands. Check for Python 3.11 with <code>python3 --version</code> on macOS/Linux or <code>py --version</code> on Windows. If it is missing, use the setup instructions from your instructor. Open a text editor, make a folder for practice, and save the following as <code>hello.py</code> in that folder:</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-s1">name</span> <span class="pl-c1">=</span> <span class="pl-s">"Sam"</span>
+<span class="pl-en">print</span>(<span class="pl-s">f"Hello, <span class="pl-s1"><span class="pl-kos">{</span><span class="pl-s1">name</span><span class="pl-kos">}</span></span>!"</span>)</pre></div>
+<p>In a terminal, change into that folder with <code>cd PATH_TO_YOUR_FOLDER</code> (replace the placeholder with its actual path). Run <code>python3 hello.py</code> on macOS/Linux, or <code>py hello.py</code> on Windows. You should see <code>Hello, Sam!</code>. On Windows, use <code>py</code> instead of <code>python3</code> in the commands below. Commands are typed in the terminal; Python examples go in a <code>.py</code> file.</p>
+<p><strong>Try it:</strong> Change the name and run the file again. What changed? If the file is not found, check the folder and spelling. If Python is not found, check the version command above.</p>
+<div class="markdown-heading"><h2 class="heading-element">2. Values and decisions (20 minutes)</h2><a id="user-content-2-values-and-decisions-20-minutes" class="anchor" aria-label="Permalink: 2. Values and decisions (20 minutes)" href="#user-content-2-values-and-decisions-20-minutes"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>A variable is a name for a value. Text is in quotes, numbers are not, and <code>True</code> or <code>False</code> represent yes/no values. <code>=</code> stores a value; <code>==</code> asks whether two values are equal.</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-s1">seats</span> <span class="pl-c1">=</span> <span class="pl-c1">2</span>
+<span class="pl-s1">confirmed</span> <span class="pl-c1">=</span> <span class="pl-c1">False</span>
+<span class="pl-en">print</span>(<span class="pl-s1">seats</span> <span class="pl-c1">&gt;</span> <span class="pl-c1">0</span>)          <span class="pl-c"># True</span>
+<span class="pl-en">print</span>(<span class="pl-s1">confirmed</span> <span class="pl-c1">==</span> <span class="pl-c1">True</span>)  <span class="pl-c"># False</span></pre></div>
+<p>An <code>if</code> chooses what to do. The colon starts a block; the four spaces before <code>print</code> show that it belongs to the block. Python uses indentation to group lines.</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-s1">seats</span> <span class="pl-c1">=</span> <span class="pl-c1">2</span>
+<span class="pl-k">if</span> <span class="pl-s1">seats</span> <span class="pl-c1">&gt;</span> <span class="pl-c1">0</span>:
+    <span class="pl-en">print</span>(<span class="pl-s">"Available"</span>)
+<span class="pl-k">else</span>:
+    <span class="pl-en">print</span>(<span class="pl-s">"Full"</span>)</pre></div>
+<p><strong>Try it:</strong> Predict the output. Set <code>seats</code> to <code>0</code> and run it again. Why does the output change?</p>
+<div class="markdown-heading"><h2 class="heading-element">3. Functions (20 minutes)</h2><a id="user-content-3-functions-20-minutes" class="anchor" aria-label="Permalink: 3. Functions (20 minutes)" href="#user-content-3-functions-20-minutes"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>A function groups steps under a name. The values in parentheses are inputs. <code>return</code> sends an answer back to the caller; <code>print</code> only displays it. Save and run this example:</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-k">def</span> <span class="pl-en">has_space</span>(<span class="pl-s1">seats</span>):
+    <span class="pl-k">return</span> <span class="pl-s1">seats</span> <span class="pl-c1">&gt;</span> <span class="pl-c1">0</span>
+<span class="pl-en">print</span>(<span class="pl-en">has_space</span>(<span class="pl-c1">2</span>))
+<span class="pl-en">print</span>(<span class="pl-en">has_space</span>(<span class="pl-c1">0</span>))</pre></div>
+<p>The two calls use the same function with different inputs. The output is <code>True</code> then <code>False</code>.</p>
+<p><strong>Try it:</strong> Write <code>greeting(name)</code> that returns <code>"Hello, " + name</code>. Call it with <code>"Lee"</code> and print the result. Change the input and run it again.</p>
+<div class="markdown-heading"><h2 class="heading-element">4. Lists, loops and dictionaries (25 minutes)</h2><a id="user-content-4-lists-loops-and-dictionaries-25-minutes" class="anchor" aria-label="Permalink: 4. Lists, loops and dictionaries (25 minutes)" href="#user-content-4-lists-loops-and-dictionaries-25-minutes"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>A list holds items in order. A <code>for</code> loop visits them one at a time. Here <code>slot</code> is the current item. The indented line runs once per item:</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-s1">slots</span> <span class="pl-c1">=</span> [<span class="pl-s">"09:00"</span>, <span class="pl-s">"10:00"</span>]
+<span class="pl-k">for</span> <span class="pl-s1">slot</span> <span class="pl-c1">in</span> <span class="pl-s1">slots</span>:
+    <span class="pl-en">print</span>(<span class="pl-s1">slot</span>)</pre></div>
+<p>A dictionary holds named fields. Use a key in brackets to read a field. Keys are case-sensitive. <code>get</code> can supply a default when a key is missing.</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-s1">slot</span> <span class="pl-c1">=</span> {<span class="pl-s">"time"</span>: <span class="pl-s">"09:00"</span>, <span class="pl-s">"available"</span>: <span class="pl-c1">True</span>}
+<span class="pl-en">print</span>(<span class="pl-s1">slot</span>[<span class="pl-s">"time"</span>])
+<span class="pl-en">print</span>(<span class="pl-s1">slot</span>.<span class="pl-c1">get</span>(<span class="pl-s">"note"</span>, <span class="pl-s">"No note"</span>))</pre></div>
+<p><strong>Try it:</strong> Make a list of two dictionaries, each with <code>time</code> and <code>available</code>. Loop through them and print the time only when <code>available</code> is <code>True</code>. Use made-up times. Check the answer below after trying.</p>
+<div class="markdown-heading"><h2 class="heading-element">5. JSON (15 minutes)</h2><a id="user-content-5-json-15-minutes" class="anchor" aria-label="Permalink: 5. JSON (15 minutes)" href="#user-content-5-json-15-minutes"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>JSON is a text format often used to exchange data. It looks like Python dictionaries and lists, but JSON uses double quotes and lowercase <code>true</code>, <code>false</code> and <code>null</code>. Python uses <code>True</code>, <code>False</code> and <code>None</code>. Convert JSON text to Python values before reading its fields:</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-k">import</span> <span class="pl-s1">json</span>
+<span class="pl-s1">raw</span> <span class="pl-c1">=</span> <span class="pl-s">'{"time": "10:00", "available": true}'</span>
+<span class="pl-s1">slot</span> <span class="pl-c1">=</span> <span class="pl-s1">json</span>.<span class="pl-c1">loads</span>(<span class="pl-s1">raw</span>)
+<span class="pl-en">print</span>(<span class="pl-s1">slot</span>[<span class="pl-s">"time"</span>])
+<span class="pl-en">print</span>(<span class="pl-s1">slot</span>[<span class="pl-s">"available"</span>])</pre></div>
+<p><code>json.loads</code> reads a string; <code>json.dumps</code> makes JSON text from a Python value. <code>import</code> makes Python's built-in JSON tools available. No extra package is needed.</p>
+<p><strong>Try it:</strong> Change the JSON time to <code>"11:00"</code>. What do the two print lines show? Try <code>json.dumps(slot)</code> and notice that <code>True</code> becomes <code>true</code> in the JSON text.</p>
+<div class="markdown-heading"><h2 class="heading-element">6. Put it together (30 minutes)</h2><a id="user-content-6-put-it-together-30-minutes" class="anchor" aria-label="Permalink: 6. Put it together (30 minutes)" href="#user-content-6-put-it-together-30-minutes"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>The bootcamp's sample assistant handles appointment slots. Use fictional data here. Create <code>practice.py</code> with this starter:</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-k">def</span> <span class="pl-en">describe</span>(<span class="pl-s1">slot</span>):
+    <span class="pl-k">return</span> <span class="pl-s">"TODO"</span>
+<span class="pl-k">assert</span> <span class="pl-en">describe</span>({<span class="pl-s">"time"</span>: <span class="pl-s">"09:00"</span>, <span class="pl-s">"available"</span>: <span class="pl-c1">True</span>}) <span class="pl-c1">==</span> <span class="pl-s">"09:00: available"</span>
+<span class="pl-k">assert</span> <span class="pl-en">describe</span>({<span class="pl-s">"time"</span>: <span class="pl-s">"10:00"</span>, <span class="pl-s">"available"</span>: <span class="pl-c1">False</span>}) <span class="pl-c1">==</span> <span class="pl-s">"10:00: full"</span>
+<span class="pl-en">print</span>(<span class="pl-s">"Checks passed"</span>)</pre></div>
+<p>Replace the <code>return "TODO"</code> line with a decision that returns the expected text for either value of <code>available</code>. Run <code>python3 practice.py</code> (Windows: <code>py practice.py</code>). <code>assert</code> checks that a result is what you expect; it stops with an <code>AssertionError</code> if not. When both checks pass, you will see <code>Checks passed</code>. Try another fictional time and add your own check.</p>
+<p>If stuck, read the final line of the error and the line number above it. <code>SyntaxError</code> often means a missing colon, quote or bracket; <code>IndentationError</code> means the spaces do not line up; <code>KeyError</code> means the dictionary key is missing or spelled differently. Change one thing and run again. The solution is below.</p>
+<div class="markdown-heading"><h2 class="heading-element">7. Readiness check (15 minutes)</h2><a id="user-content-7-readiness-check-15-minutes" class="anchor" aria-label="Permalink: 7. Readiness check (15 minutes)" href="#user-content-7-readiness-check-15-minutes"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Without looking at the answers, can you:</p>
+<ul>
+<li>Run a <code>.py</code> file from the folder that contains it?</li>
+<li>Explain the difference between <code>=</code> and <code>==</code>, and between <code>print</code> and <code>return</code>?</li>
+<li>Write an <code>if</code>, a function with an input, and a loop through a list?</li>
+<li>Read a dictionary field and turn JSON text into a Python value?</li>
+<li>Run the two checks in section 6 and explain a failure?</li>
+</ul>
+<p>If any step is unfamiliar, revisit that section and rerun its example. Next, use <a href="https://github.com/honestsoul/production-ai-bootcamp-course/blob/main/STARTER.md">STARTER.md</a> (repository access required) to run the VoiceDesk core tests locally without an API key. From the repository root, the command on macOS/Linux is <code>python3 -m unittest discover -s tests -p 'test_core.py' -v</code>; on Windows PowerShell use <code>py -m unittest discover -s tests -p "test_core.py" -v</code>. This is a local check, not a production deployment. The starter uses synthetic data; do not enter real personal or appointment data.</p>
+<div class="markdown-heading"><h2 class="heading-element">Answers</h2><a id="user-content-answers" class="anchor" aria-label="Permalink: Answers" href="#user-content-answers"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><strong>1.</strong> The greeting changes to the name you stored.</p>
+<p><strong>2.</strong> With <code>2</code>, the example prints <code>Available</code>. With <code>0</code>, <code>seats &gt; 0</code> is false, so it prints <code>Full</code>.</p>
+<p><strong>3.</strong> One solution:</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-k">def</span> <span class="pl-en">greeting</span>(<span class="pl-s1">name</span>):
+    <span class="pl-k">return</span> <span class="pl-s">"Hello, "</span> <span class="pl-c1">+</span> <span class="pl-s1">name</span>
+<span class="pl-en">print</span>(<span class="pl-en">greeting</span>(<span class="pl-s">"Lee"</span>))  <span class="pl-c"># Hello, Lee</span></pre></div>
+<p><strong>4.</strong> One solution:</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-s1">slots</span> <span class="pl-c1">=</span> [{<span class="pl-s">"time"</span>: <span class="pl-s">"09:00"</span>, <span class="pl-s">"available"</span>: <span class="pl-c1">True</span>}, {<span class="pl-s">"time"</span>: <span class="pl-s">"10:00"</span>, <span class="pl-s">"available"</span>: <span class="pl-c1">False</span>}]
+<span class="pl-k">for</span> <span class="pl-s1">slot</span> <span class="pl-c1">in</span> <span class="pl-s1">slots</span>:
+    <span class="pl-k">if</span> <span class="pl-s1">slot</span>[<span class="pl-s">"available"</span>]:
+        <span class="pl-en">print</span>(<span class="pl-s1">slot</span>[<span class="pl-s">"time"</span>])</pre></div>
+<p>This prints only <code>09:00</code>. The <code>print</code> is inside the <code>if</code>, which is inside the loop.</p>
+<p><strong>5.</strong> It prints <code>11:00</code> and <code>True</code>.</p>
+<p><strong>6.</strong> One solution:</p>
+<div class="highlight highlight-source-python"><pre><span class="pl-k">def</span> <span class="pl-en">describe</span>(<span class="pl-s1">slot</span>):
+    <span class="pl-k">if</span> <span class="pl-s1">slot</span>[<span class="pl-s">"available"</span>]:
+        <span class="pl-k">return</span> <span class="pl-s1">slot</span>[<span class="pl-s">"time"</span>] <span class="pl-c1">+</span> <span class="pl-s">": available"</span>
+    <span class="pl-k">return</span> <span class="pl-s1">slot</span>[<span class="pl-s">"time"</span>] <span class="pl-c1">+</span> <span class="pl-s">": full"</span></pre></div>
+<p>Keep the two <code>assert</code> lines from the starter below the function to check it. <code>return</code> ends the function, so the final line is reached only when the slot is not available.</p>
+</article>
+                    </main>
+                </div>
+            <footer><div><strong>Python refresh</strong><span>Production AI Bootcamp · Preparatory course</span></div><a href="#top">Back to top ↑</a></footer>
+            </body>
+        </html>
+    
